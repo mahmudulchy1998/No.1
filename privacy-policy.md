@@ -28,7 +28,7 @@ All authentication and signaling data is encrypted in transit via HTTPS/TLS. We 
 ## 6. Account & Data Deletion
 You may permanently delete your NO.1 account and associated authentication data at any time:
 - **In-App:** Open **NO.1 → Profile → Delete Account** and confirm.
-- **Web Request:** Visit `https://YOUR_GITHUB_USERNAME.github.io/no1-legal/delete-account` or email `YOUR_GMAIL@gmail.com` with the subject **"NO.1 Account Deletion Request"** from your signed-in Gmail address. Requests are processed within **14 days**.
+- **Web Request:** Visit `https://mahmudulchy1998.github.io/No.1/delete-account` or email `mahmudulchy1998@gmail.com` with the subject **"NO.1 Account Deletion Request"** from your signed-in Gmail address. Requests are processed within **14 days**.
 
 ## 7. Children's Privacy
 NO.1 is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13.
