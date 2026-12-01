@@ -3,7 +3,7 @@
 **Effective Date:** November 28, 2026  
 **Developer:** Md Mahmudul Bari Chowdhury  
 **App Package:** com.no1.cardgame  
-**Contact Email:** mahmudulchy@gmail.com
+**Contact Email:** mahmudulchy1998@gmail.com
 
 ## 1. Overview
 NO.1 is a free-to-play digital card game. This Privacy Policy explains what information is collected when you play NO.1, how it is used, and how you can delete your account and data.
